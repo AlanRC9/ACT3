@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:stretchColumns="*"
+    android:padding="16dp">
+
+    <TableRow>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:layout_weight="1"
+            android:background="#A245CA" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:layout_weight="1"
+            android:background="#1F2C9E" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:layout_weight="1"
+            android:background="#1F79A2" />
+
+    </TableRow>
+
+    <TableRow>
+
+        <View
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:layout_span="3"
+            android:background="#65A21F" />
+
+    </TableRow>
+
+    <TableRow>
+
+        <View
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:layout_span="2"
+            android:background="#B286C5" />
+
+        <View
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:background="#0D17D3" />
+
+    </TableRow>
+
+</TableLayout>

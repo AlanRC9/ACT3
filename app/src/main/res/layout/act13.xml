@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <View
+        android:id="@+id/view5"
+        android:layout_width="228dp"
+        android:layout_height="230dp"
+        android:layout_alignParentTop="false"
+        android:layout_alignParentRight="false"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="0dp"
+        android:layout_toRightOf="@id/view4"
+        android:background="#9C087B" />
+
+    <View
+        android:id="@+id/view4"
+        android:layout_width="152dp"
+        android:layout_height="233dp"
+        android:layout_below="@id/view3"
+        android:layout_marginTop="3dp"
+        android:background="#C5A402" />
+
+    <View
+        android:id="@+id/view"
+        android:layout_width="130dp"
+        android:layout_height="130dp"
+        android:layout_alignParentLeft="false"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentRight="true"
+        android:background="#BA1591" />
+
+    <View
+        android:id="@+id/View2"
+        android:layout_width="167dp"
+        android:layout_height="133dp"
+        android:layout_marginRight="3dp"
+        android:layout_toLeftOf="@id/view"
+        android:background="#9500FF" />
+
+    <View
+        android:id="@+id/view3"
+        android:layout_width="wrap_content"
+        android:layout_height="330dp"
+        android:layout_below="@id/View2"
+        android:layout_marginRight="5dp"
+        android:background="#10CF7C" />
+</RelativeLayout>
